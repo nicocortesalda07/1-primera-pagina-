@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mi primera página web hecha con HTML, CSS y JavaScript.">
+  <title>Mi primera web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <section>
+      <span class="pildora"><span class="punto"></span>¡Hola, mundo!</span>
+      <h1>Esta es mi primera web, aprendiendo <span id="palabra" class="titulo-grad">HTML.</span></h1>
+      <p class="lead">Soy Nicolas Cortes Aldana, aprendiz de ADSO. Este es mi primer proyecto con HTML, CSS y JavaScript, y cada día aprendo algo nuevo.</p>
+
+      <div class="acciones">
+        <a class="boton" href="#interactivo">Probar el JavaScript</a>
+        <a class="boton sec" href="#aprendiendo">Qué estoy aprendiendo</a>
+      </div>
+
+      <div class="stats">
+        <div><strong data-contar="3">0</strong><span>Tecnologías</span></div>
+        <div><strong id="stat-saludos">0</strong><span>Saludos enviados</span></div>
+      </div>
+    </section>
+
+    <section class="cluster" aria-hidden="true">
+      <article class="tarjeta flota codigo c1" data-tilt>
+        <span class="badge">HTML</span>
+        <pre>&lt;h1&gt;¡Hola, mundo!&lt;/h1&gt;</pre>
+      </article>
+      <article class="tarjeta flota codigo c2" style="--d:-2s" data-tilt>
+        <span class="badge">CSS</span>
+        <pre>h1 { color: orange; }</pre>
+      </article>
+      <article class="tarjeta flota codigo c3" style="--d:-4s" data-tilt>
+        <span class="badge">JavaScript</span>
+        <pre>alert("¡Funciona!");</pre>
+      </article>
+    </section>
+  </header>
+
+  <main class="contenido">
+    <section class="bloque revelar">
+      <h2>Sobre mí</h2>
+      <p>Estoy empezando mi camino como desarrollador de software. Con esta página practico la estructura, el diseño y la interacción de un sitio web.</p>
+    </section>
+
+    <section class="bloque revelar" id="aprendiendo">
+      <h2>Lo que estoy aprendiendo</h2>
+      <div class="tres">
+        <article class="tarjeta aprende" data-tilt>
+          <span class="badge">HTML</span>
+          <h3>La estructura</h3>
+          <p>Títulos, párrafos, listas y secciones que le dan forma a la página.</p>
+        </article>
+        <article class="tarjeta aprende" data-tilt>
+          <span class="badge">CSS</span>
+          <h3>El diseño</h3>
+          <p>Colores, tipografías, animaciones y diseño adaptable a cualquier pantalla.</p>
+        </article>
+        <article class="tarjeta aprende" data-tilt>
+          <span class="badge">JS</span>
+          <h3>La interacción</h3>
+          <p>Botones, eventos y cambios en la página sin recargarla.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bloque revelar" id="interactivo">
+      <h2>Prueba el JavaScript</h2>
+      <article class="tarjeta zona-saludo">
+        <p id="mensaje" class="mensaje">Presiona el botón para recibir un saludo.</p>
+        <button id="btn-saludar" class="boton" type="button">Saludar 👋</button>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nicolas Cortes Aldana — Aprendiz ADSO</p>
+  </footer>
+
+  <script src="js/efectos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

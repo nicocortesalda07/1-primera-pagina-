@@ -1,0 +1,39 @@
+/* Estilos propios de "Mi primera web" (el tema general está en tema.css) */
+
+/* Tarjetas de código del encabezado */
+.cluster { position: relative; min-height: 360px; }
+.codigo { position: absolute; width: 270px; padding: 1.1rem 1.2rem; }
+.codigo pre {
+  margin: 0.8rem 0 0;
+  font-family: "Courier New", monospace;
+  font-size: 0.95rem;
+  color: var(--amarillo);
+  white-space: pre-wrap;
+}
+.c1 { top: 0; left: 4%; rotate: -4deg; }
+.c2 { top: 120px; right: 0; rotate: 4deg; }
+.c3 { top: 240px; left: 14%; rotate: -2deg; }
+
+@media (max-width: 900px) {
+  .cluster { display: none; }
+}
+
+#palabra { display: inline-block; transition: opacity 0.35s, transform 0.35s; }
+#palabra.sale { opacity: 0; transform: translateY(-14px); }
+
+/* Contenido */
+.contenido { max-width: 1000px; margin: 0 auto; padding: 1rem 1.5rem 3rem; }
+.bloque { margin-bottom: 3.5rem; }
+.bloque h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+.bloque > p { color: var(--suave); max-width: 40rem; }
+
+.tres { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.3rem; }
+.aprende { padding: 1.4rem; }
+.aprende h3 { margin: 0.9rem 0 0.4rem; }
+.aprende p { margin: 0; color: var(--suave); }
+
+.zona-saludo { padding: 2rem; text-align: center; }
+.mensaje { min-height: 2rem; margin: 0 0 1.2rem; font-size: 1.3rem; font-weight: 500; }
+.mensaje.pop { animation: pop 0.35s ease-out; }
+
+footer { text-align: center; padding: 2rem 1rem; color: var(--suave); font-size: 0.9rem; }
